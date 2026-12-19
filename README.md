@@ -27,3 +27,5 @@ Distributed Zero-Trust Threat Detection, Packet/Flow Forensics, and Automated SO
 python3 -m unittest discover -s tests -v
 python3 -m aegis.cli simulate --events 50
 ```
+
+![aegis-threat-mesh preview](preview.svg)
